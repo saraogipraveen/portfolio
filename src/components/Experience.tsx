@@ -16,6 +16,7 @@ const experience = [
             "Led large-scale frontend modernisation (Angular → React 18, Node.js 14 → 20) with zero prod incidents.",
             "Optimised CI/CD pipelines, reducing runtime by ~30 mins per run via parallelization and caching.",
             "Designed complex data-heavy scenario analysis features using AG Grid v30.",
+            "Championed AI-assisted development (Copilot, Cline) for rapid prototyping and migrations, cutting delivery timelines from ~2 weeks to 2 days.",
             "Consolidated multiple UI repositories into a single monorepo for leaner maintenance."
         ]
     },
@@ -121,7 +122,7 @@ export function Experience() {
                         <span className="text-sm leading-none">🇬🇧</span> GLASGOW, UK
                     </div>
                     <div className="px-3 py-1 rounded-full bg-white/5 border border-white/10 font-[family-name:var(--font-fira-code)] text-[10px] text-zinc-500 whitespace-nowrap">
-                        8.5+ YEARS EXP
+                        9.5+ YEARS EXP
                     </div>
                     <div className="px-3 py-1 rounded-full bg-white/5 border border-white/10 font-[family-name:var(--font-fira-code)] text-[10px] text-zinc-500 whitespace-nowrap">
                         {experience.length} ROLES

@@ -15,14 +15,14 @@ const firaCode = Fira_Code({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://praveen-saraogi.com'),
+  metadataBase: new URL('https://praveensaraogi.com'),
   title: "Praveen Saraogi | Senior Frontend Engineer",
   description:
     "Senior Frontend Engineer specializing in React, Next.js, and high-performance enterprise applications. Based in Glasgow, UK.",
   openGraph: {
     title: "Praveen Saraogi | Senior Frontend Engineer",
     description: "Senior Frontend Engineer specializing in React, Next.js, and high-performance enterprise applications.",
-    url: "https://praveen-saraogi.com", // Adjust as needed
+    url: "https://praveensaraogi.com",
     siteName: "Praveen Saraogi Portfolio",
     images: [
       {
